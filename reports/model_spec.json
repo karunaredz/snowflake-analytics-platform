@@ -1,0 +1,188 @@
+{
+  "intercept": -0.40227068722558507,
+  "numeric": [
+    {
+      "name": "num_of_prev_attempts",
+      "median": 0.0,
+      "mean": 0.15939713092427818,
+      "scale": 0.4716554956415244,
+      "weight": 0.12498020195573699
+    },
+    {
+      "name": "studied_credits",
+      "median": 60.0,
+      "mean": 76.334301797712,
+      "scale": 38.243971220780224,
+      "weight": 0.11102171794203947
+    },
+    {
+      "name": "registration_day",
+      "median": -53.0,
+      "mean": -66.48011621572545,
+      "scale": 47.49824263037109,
+      "weight": 0.024059883428820088
+    },
+    {
+      "name": "clicks_before_start",
+      "median": 27.0,
+      "mean": 74.75649173778827,
+      "scale": 136.40920320883436,
+      "weight": -0.024686482088564894
+    },
+    {
+      "name": "clicks_to_date",
+      "median": 176.0,
+      "mean": 276.248992191756,
+      "scale": 330.7849820849836,
+      "weight": -0.050241963350526796
+    },
+    {
+      "name": "active_days_to_date",
+      "median": 10.0,
+      "mean": 10.66003268567278,
+      "scale": 7.189773839647779,
+      "weight": -0.3504601968071636
+    },
+    {
+      "name": "resources_to_date",
+      "median": 23.0,
+      "mean": 28.828618122389685,
+      "scale": 21.877432520991448,
+      "weight": -0.23921480132358905
+    },
+    {
+      "name": "days_since_last_active",
+      "median": 3.0,
+      "mean": 4.650118031596151,
+      "scale": 5.835587823107315,
+      "weight": 0.19364105727097355
+    },
+    {
+      "name": "clicks_last_2_weeks",
+      "median": 85.0,
+      "mean": 141.8035954240058,
+      "scale": 179.01226440115943,
+      "weight": 0.03059809668267828
+    },
+    {
+      "name": "n_due_to_date",
+      "median": 1.0,
+      "mean": 0.8602869075721808,
+      "scale": 0.4507936923843588,
+      "weight": 0.06313420332701065
+    },
+    {
+      "name": "n_submitted_to_date",
+      "median": 1.0,
+      "mean": 0.7592155438532776,
+      "scale": 0.4975917691821719,
+      "weight": -0.20647808793121386
+    },
+    {
+      "name": "n_missing_to_date",
+      "median": 0.0,
+      "mean": 0.10107136371890321,
+      "scale": 0.31601054076807533,
+      "weight": 0.4151832954232511
+    },
+    {
+      "name": "mean_score_to_date",
+      "median": 77.0,
+      "mean": 73.88912293444707,
+      "scale": 18.568080544838896,
+      "weight": -0.3737941532406027
+    },
+    {
+      "name": "n_late_to_date",
+      "median": 0.0,
+      "mean": 0.18391138550935174,
+      "scale": 0.3895620474874154,
+      "weight": 0.2746297880065931
+    }
+  ],
+  "indicators": [
+    {
+      "name": "registration_day",
+      "mean": 0.0002542218994007627,
+      "scale": 0.015942310705372283,
+      "weight": -0.015248312995965376
+    },
+    {
+      "name": "days_since_last_active",
+      "mean": 0.03348465589250045,
+      "scale": 0.17989839830376836,
+      "weight": 0.18945446523958107
+    },
+    {
+      "name": "mean_score_to_date",
+      "mean": 0.2733974940984202,
+      "scale": 0.44570315717877124,
+      "weight": 0.07147788856129636
+    }
+  ],
+  "categorical": [
+    {
+      "name": "highest_education",
+      "level": "A Level or Equivalent",
+      "weight": -0.20978496413815342
+    },
+    {
+      "name": "highest_education",
+      "level": "HE Qualification",
+      "weight": -0.30752622452199685
+    },
+    {
+      "name": "highest_education",
+      "level": "Lower Than A Level",
+      "weight": 0.39185157929190023
+    },
+    {
+      "name": "highest_education",
+      "level": "No Formal quals",
+      "weight": 0.5229678960538178
+    },
+    {
+      "name": "highest_education",
+      "level": "Post Graduate Qualification",
+      "weight": -0.5448929093381213
+    },
+    {
+      "name": "code_module",
+      "level": "AAA",
+      "weight": -0.4033422941264597
+    },
+    {
+      "name": "code_module",
+      "level": "BBB",
+      "weight": -0.279268220031889
+    },
+    {
+      "name": "code_module",
+      "level": "CCC",
+      "weight": 0.08579371963367419
+    },
+    {
+      "name": "code_module",
+      "level": "DDD",
+      "weight": 0.7046130076719653
+    },
+    {
+      "name": "code_module",
+      "level": "EEE",
+      "weight": -0.2190859082445338
+    },
+    {
+      "name": "code_module",
+      "level": "FFF",
+      "weight": 0.8435358006105856
+    },
+    {
+      "name": "code_module",
+      "level": "GGG",
+      "weight": -0.8796307281658989
+    }
+  ],
+  "calibration": {
+    "method": "none"
+  }
+}

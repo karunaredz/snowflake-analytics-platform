@@ -1,0 +1,6 @@
+"code_module","code_presentation","id_student","gender","region","highest_education","imd_band","age_band","num_of_prev_attempts","studied_credits","disability","final_result"
+"AAA","2013J","101","M","Scotland","HE Qualification","90-100%","55<=","0","60","N","Pass"
+"AAA","2013J","102","F","Wales","A Level or Equivalent","10-20","0-35","1","120","Y","Withdrawn"
+"AAA","2013J","103","F","London Region","Lower Than A Level","?","35-55","0","60","N","Fail"
+"BBB","2014B","101","M","Scotland","HE Qualification","50-60%","55<=","0","60","N","Distinction"
+"BBB","2014B","201","M","Ireland","A Level or Equivalent","20-30%","0-35","0","30","N","Withdrawn"

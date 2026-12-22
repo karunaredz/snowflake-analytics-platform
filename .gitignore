@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Local data and the DuckDB reference build: never committed.
+data/
+
+# Local database files
+*.duckdb
+*.duckdb.wal
+
+# Secrets and local settings
+.env
+*.p8
+*.pem
+
+# OS and editors
+.DS_Store
+.vscode/
+.idea/
+.positron/
