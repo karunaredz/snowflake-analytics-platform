@@ -557,9 +557,11 @@ def cost(conn, s: Settings, paths: Paths) -> pd.DataFrame:
         "SELECT coalesce(sum(credits_used), 0) AS credits, "
         "coalesce(sum(credits_used_compute), 0) AS compute, "
         "coalesce(sum(credits_used_cloud_services), 0) AS cloud_services "
-        "FROM TABLE(INFORMATION_SCHEMA.WAREHOUSE_METERING_HISTORY("
-        "DATE_RANGE_START => DATEADD('day', -14, CURRENT_DATE()), "
-        f"WAREHOUSE_NAME => '{s.warehouse}'))",
+        # ACCOUNT_USAGE is the complete record. The INFORMATION_SCHEMA function of the
+        # same name can omit a warehouse's usage entirely, so it is not used here.
+        "FROM SNOWFLAKE.ACCOUNT_USAGE.WAREHOUSE_METERING_HISTORY "
+        "WHERE start_time >= DATEADD('day', -14, CURRENT_DATE()) "
+        f"AND warehouse_name = '{s.warehouse}'",
     ).iloc[0]
     by_step = sf.query(
         conn,
@@ -608,8 +610,8 @@ def cost(conn, s: Settings, paths: Paths) -> pd.DataFrame:
             "warehouse, not per query, so credits by step are estimated from each step's share "
             "of execution time.",
             md_table(by_step),
-            "Metering data can lag by up to a few hours, so run this step again later for "
-            "final numbers.",
+            "Credits come from `SNOWFLAKE.ACCOUNT_USAGE.WAREHOUSE_METERING_HISTORY`, which "
+            "can lag by up to three hours, so run this step again later for final numbers.",
         ],
     )
     return by_step

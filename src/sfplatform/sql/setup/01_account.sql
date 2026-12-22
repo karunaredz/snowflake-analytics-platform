@@ -58,6 +58,8 @@ GRANT USAGE ON WAREHOUSE {{warehouse}} TO ROLE {{support_role}};
 GRANT CREATE DATABASE ON ACCOUNT TO ROLE {{engineer_role}};
 GRANT EXECUTE TASK ON ACCOUNT TO ROLE {{engineer_role}};
 GRANT MONITOR USAGE ON ACCOUNT TO ROLE {{engineer_role}};
+-- Read access to the ACCOUNT_USAGE views, for the cost report.
+GRANT DATABASE ROLE SNOWFLAKE.USAGE_VIEWER TO ROLE {{engineer_role}};
 GRANT APPLY MASKING POLICY ON ACCOUNT TO ROLE {{governor_role}};
 GRANT APPLY ROW ACCESS POLICY ON ACCOUNT TO ROLE {{governor_role}};
 GRANT APPLY TAG ON ACCOUNT TO ROLE {{governor_role}};
